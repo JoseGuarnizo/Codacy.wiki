@@ -11,11 +11,16 @@ Fecha: 22 – 03 – 2018
 PROYECTO FINAL
 
 ANEXO 1
-DOCUMENTO DE REQUISITOS
-SISTEMA DE REGISTRO PARA CURSOS EN LÍNEA
-ESPECIFICACIÓN DE REQUISITOS DE SOFTWARE
-VERSIÓN 1.0
+
+                                                                                                   DOCUMENTO DE REQUISITOS
+
+                                                                                  SISTEMA DE REGISTRO PARA CURSOS EN LÍNEA
+
+                                                                                  ESPECIFICACIÓN DE REQUISITOS DE SOFTWARE
+
+                                                                                                               VERSIÓN 1.0
  
+
 1. Introducción
 La especificación de requisitos de software se realiza con el fin de extraer todas las funcionalidades que el cliente requiera para satisfacer sus necesidades, mismas que son de vital de importancia dados que de estas depende que la solución de software cumpla con el objetivo inicialmente planteado.
 1.1 Propósito
