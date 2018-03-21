@@ -306,13 +306,13 @@ Anexo 5
 
 
 
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/proceso.PNG)
 
 
 5.2 Diagrama de Actividad
 
 
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/actividad.PNG)
 
 
 
@@ -322,20 +322,20 @@ Anexo 5
 
 5.3 Diagrama de Secuencia
 
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/secuencia.PNG)
 
 5.4 Diagrama Clases
 
 
 
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/ClasesM.PNG)
 
 
 5.4 Diagrama de Paquetes
 
 
 
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/Paquetes.PNG)
 
 
 
@@ -354,10 +354,12 @@ Anexo 5
 
 5.6 Diagrama de Componentes
 
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/componentes.PNG)
 
 
 
 5.7 Diagrama de Despliegue
 
+
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/despligue.PNG)
 
