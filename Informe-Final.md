@@ -164,6 +164,7 @@ RF01
 
 2.2.  Diagrama de casos de uso 
 
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/General.PNG)
 
 2.2.1 Diagrama de Caso de Uso Específico
 
