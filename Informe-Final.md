@@ -22,10 +22,15 @@ ANEXO 1
  
 
 1. Introducción
+
 La especificación de requisitos de software se realiza con el fin de extraer todas las funcionalidades que el cliente requiera para satisfacer sus necesidades, mismas que son de vital de importancia dados que de estas depende que la solución de software cumpla con el objetivo inicialmente planteado.
+
 1.1 Propósito
+
 El presente documento tiene como propósito definir las especificaciones funcionales, especificaciones no funcionales y su relación con atributos de calidad para el desarrollo de sistema de registro para cursos en línea, el cual será utilizado por los estudiantes de la UTPL.
+
 1.2 Alcance
+
 La especificación de requisitos está dirigida al estudiante UTPL, para llevar el control de registro,  para automatizar y mejorar  el registro en línea.
 
 
@@ -63,9 +68,12 @@ ANEXO 2
  
 DOCUMENTO  CASOS DE USO
  
-SISTEMA DE MATRICULACIÓN DE CURSOS EN LÍNEA
-ESPECIFICACIÓN DE CASOS DE USO
-VERSIÓN 1.0
+                                                                               SISTEMA DE MATRICULACIÓN DE CURSOS EN LÍNEA
+
+                                                                                            ESPECIFICACIÓN DE CASOS DE USO
+
+                                                                                                               VERSIÓN 1.0
+
  
 1. Modelado de actores
 
@@ -93,6 +101,7 @@ Anexo 3
 3. ESPECIFICACIONES DE CASOS DE USO 
 
 UC01
+
 Especificación del caso de uso –  Registrar
 
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla7.PNG)
@@ -156,20 +165,6 @@ Anexo 5
 
 
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/Paquetes.PNG)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 5.6 Diagrama de Componentes
