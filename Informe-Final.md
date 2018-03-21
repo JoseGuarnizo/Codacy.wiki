@@ -1,8 +1,12 @@
 
 FUNDAMENTOS DE INGENIERÍA DE SOFTWARE
+
 Integrantes: Renzo Jaramillo, José Guarnizo
+
 Docente: Ing. Daniel Guamán
+
 Fecha: 22 – 03 – 2018
+
 
 PROYECTO FINAL
 
