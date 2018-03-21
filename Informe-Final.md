@@ -113,19 +113,24 @@ ANEXO 4
 Posible solución del caso de Matriculación en Línea, utilizando para ello formatos para identificar usuarios, necesidades, requisitos, actores y los casos de uso.
  
 USUARIOS
+
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla8.PNG)
  
 NECESIDADES 
+
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla10.PNG)
  
 REQUISITOS 
+
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla11.PNG)
 
  
 ACTORES 
+
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla13.PNG)
  
 CASOS DE USO
+
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla14.PNG)
 
 
