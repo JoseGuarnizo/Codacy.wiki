@@ -25,78 +25,16 @@ La especificación de requisitos está dirigida al estudiante UTPL, para llevar 
 
 2.1 Requisitos Funcionales
 
-Tabla 1. Requisito Funcional RF01
-Identificación de requisito
-RF01
-Nombre de requisito
-Registrar 
-Características
-Podrá realizar el ingreso de datos personales.
-Descripción del requisito
-El sistema permitirá al usuario(Estudiante) registrarse al sistema, el estudiante deben suministrar los siguientes datos:
-Nombres, apellidos, cédula, usuario y password.
-Requisito No Funcional
-RNF01, RNF02.
-Prioridad del requisito
-Alta
-Elaboración: José Guarnizo
- 
+
+ ![](https://github.com/JoseGuarnizo/Codacy/blob/master/Tabla1.PNG)
 
 2.2 Requisitos no Funcionales
 
-Tabla 1. Requisito no funcional RNF01
-Identificación del requisito
-RNF01
-Nombre del requisito
-Tiempo de Respuesta
-Características
-El tiempo de respuesta de comunicación (Base de Datos) para el almacenamiento de los datos no sobre pase un tiempo de 3s.
-Descripción del requisito
-Comunicación con Base de datos será de forma correcta y guardará todos los parámetros (nombre, apellido, cedula, usuario y password).
-Prioridad del requisito
-Alta
-Elaboración: Renzo Jaramillo
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla2.PNG)
 
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla3.PNG) 
 
-Tabla 2. Requisito no funcional RNF02
-Identificación del requisito
-RNF02
-Nombre del requisito
-Interfaz del sistema
-Características
-El sistema presentará una interfaz para que el estudiante le sea de fácil manejo, al momento de registrar sus datos personales.
-Descripción del requisito
-El sistema debe tener una interfaz de uso intuitiva y sencilla para que el usuario tenga la impresión de que está tratando con una interfaz de agrado y de fácil manejo, en el cual pueda realizar la funcionalidad de registro de sus datos personales.
-Prioridad del requisito
-Media
-Elaboración: José Guarnizo
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Tabla 3. Requisito no funcional RNF03
-Identificación del requisito
-RNF03
-Nombre del requisito
-Persistencia Datos
-Características
-El sistema garantiza que los datos ingresado por el  estudiante se almacenan correctamente  a la DB.
-Descripción del requisito
-Garantizar que los datos  almacenados sean correctos como los ingresa el usuario.
-Prioridad del requisito
-Alta
-Elaboración: Renzo Jaramillo
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla4.PNG)
 
 
 3. Atributos de Calidad
@@ -112,19 +50,11 @@ Elaboración: Renzo Jaramillo
 3.5 Mantenibilidad El sistema incluirá documentación en el código de las funcionalidades del sistema realizado.
 
 
-
-
-
-
-
-
-
-
 ANEXO 2
  
 DOCUMENTO  CASOS DE USO
  
-SISTEMA DE GESTIÓN “XYZ”
+SISTEMA DE MATRICULACIÓN DE CURSOS EN LÍNEA
 ESPECIFICACIÓN DE CASOS DE USO
 VERSIÓN 1.0
  
@@ -132,36 +62,14 @@ VERSIÓN 1.0
 
 1.1. Tabla de actores
 
- Tabla 01. Modelado de actores
-ACTOR
-ATRIBUTOS Y RESPONSABILIDADES
-Cargo
-Estudiante
-Realizar el ingreso de sus datos personales
-Estudiante
-  Elaboración: José Guarnizo
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla5.PNG)
  
 2.  Modelado de casos de uso
  
 2.1  Lista de casos de uso
  
-Tabla 01.Modelado de casos de uso
-ID
-Nombre
-Propósito
-Actor
-ID Requisito
-UC01
-Registrar
-Registrar datos personales como Nombre, Apellido, Cédula.
-Estudiante
-RF01
-	Elaboración: Renzo Jaramillo
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla6.PNG)
  
-
-
-
-
 2.2.  Diagrama de casos de uso 
 
 ![](https://github.com/JoseGuarnizo/Codacy/blob/master/General.PNG)
@@ -178,53 +86,7 @@ Anexo 3
 UC01
 Especificación del caso de uso –  Registrar
 
-Tabla #. Caso de uso -  Registrar Estudiante
-Nombre:
-Registrar Estudiante
-Actor:
-Estudiante
-Descripción:
-Su función es Registrar sus datos personales como nombre, apellido y cédula
-Precondiciones:
-N.A.
-Actor
-Sistema
-Flujo normal
-El estudiante abre la aplicación
- 
- 
- 
- 
- 
-El estudiante selecciona el módulo  de Registro
- 
- 
- 
- 
- 
-El estudiante envía los datos a guardar.
-La aplicación de escritorio presenta el módulo:
-Registrarse
- 
-Presenta el formulario  con las siguientes opciones :
-Agregar Nombre
-Agregar Apellido
-Agregar Cédula
- 
-
-
-El sistema guarda los datos y emite un mensaje de éxito de datos guardados.
-
-Fin del caso de uso
- 
-Flujo alternativo
-FA 1: Datos requeridos no han sido ingresados
-El siguiente flujo alternativo surge cuando el estudiante no ha ingresado todo los campos obligatorios, los mismos que dará un mensaje de alerta indicando  que tipo de dato se debe ingresar.
-FA 2: Datos ingresados incorrectamente
-El siguiente flujo alternativo surge cuando el estudiante ha ingresado en los campos de registro errónea,  los mismos que dará un mensaje de alerta indicando  que tipo de dato se debe ingresar.
-
-
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla7.PNG)
 
 
 
@@ -233,72 +95,20 @@ ANEXO 4
 Posible solución del caso de Matriculación en Línea, utilizando para ello formatos para identificar usuarios, necesidades, requisitos, actores y los casos de uso.
  
 USUARIOS
-Usuario
-Descripción
-US1.
- Estudiante
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla8.PNG)
  
 NECESIDADES 
-Necesidad
-Descripción
-Usuario
-NEC1.
- Registro de cursos en Línea.
-US1
-NEC2.
-La interfaz sea amigable al usuario.
-US1
-NEC3.
-El tiempo de respuesta del sistema sea rápido.
-US1
-NEC4.
-Los datos almacenados  sean persistentes
-US1
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla10.PNG)
  
 REQUISITOS 
-Requisito
-Descripción
-Necesidad
-REQ1.
- Registrar Datos Personales
-NEC1
-REQ2.
- La interfaz de usuario amigable 
-NEC2
-REQ3.
-Tiempo de respuesta  se ha rápido en la comunicación de los componentes de GUI  y la  Base Datos
-NEC3
-REQ4.
- Los datos se mantengan correctos
-NEC41
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla11.PNG)
+
  
 ACTORES 
-Actor
-Descripción
-ACT1.
- Estudiante
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla13.PNG)
  
 CASOS DE USO
-Caso
-Descripción
-Actor
-Requisito
-UC1.
- Registro
-ACT1
-REQ1
- 
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/JoseGuarnizo/Codacy/blob/master/tabla14.PNG)
 
 
 Anexo 5
